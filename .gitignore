@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Outputs
+output/
+reports/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tools
+.vscode/
+.idea/
